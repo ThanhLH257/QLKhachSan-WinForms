@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QLKhachSan.GUI", "QLKhachSan.GUI\QLKhachSan.GUI.csproj", "{5995DE33-BF3D-4665-BCD2-66841C1EDD95}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QLKhachSan.BUS", "QLKhachSan.BUS\QLKhachSan.BUS.csproj", "{13669F68-FBFA-4A76-A31A-4F3FB7CA7EA8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QLKhachSan.DAL", "QLKhachSan.DAL\QLKhachSan.DAL.csproj", "{EACF47C5-B42E-4825-8A54-BC7349BB48BF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5995DE33-BF3D-4665-BCD2-66841C1EDD95}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5995DE33-BF3D-4665-BCD2-66841C1EDD95}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5995DE33-BF3D-4665-BCD2-66841C1EDD95}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5995DE33-BF3D-4665-BCD2-66841C1EDD95}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13669F68-FBFA-4A76-A31A-4F3FB7CA7EA8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13669F68-FBFA-4A76-A31A-4F3FB7CA7EA8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13669F68-FBFA-4A76-A31A-4F3FB7CA7EA8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13669F68-FBFA-4A76-A31A-4F3FB7CA7EA8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EACF47C5-B42E-4825-8A54-BC7349BB48BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EACF47C5-B42E-4825-8A54-BC7349BB48BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EACF47C5-B42E-4825-8A54-BC7349BB48BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EACF47C5-B42E-4825-8A54-BC7349BB48BF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6C84EC4B-E6B5-4C2D-B64E-4C7B502451B6}
+	EndGlobalSection
+EndGlobal
